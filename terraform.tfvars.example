@@ -1,0 +1,8 @@
+# Example terraform.tfvars
+# Copy to terraform.tfvars when you're ready
+
+# Your public IP in CIDR format (required)
+my_ip = "72.255.7.156/32"
+
+# Optional: override key name
+# key_name = "zee"
